@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jyothika Kotagiri - Cloud Engineer, Data Engineer, Security Builder">
+    <title>Jyothika Kotagiri - Systems Engineer</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="sidebar">
+        <div class="sidebar-content">
+            <div class="sidebar-header">
+                <h2 class="logo">JK</h2>
+                <p class="logo-subtitle">Jyothika</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#work" class="nav-link" data-section="work">Work</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="https://linkedin.com/in/kotagiri-jyothika-jk" target="_blank" class="social-link">LinkedIn</a>
+                <a href="https://github.com" target="_blank" class="social-link">GitHub</a>
+                <a href="mailto:jjyothika47@gmail.com" class="social-link">Email</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HERO SECTION -->
+        <section id="home" class="section hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">I build cloud systems and data pipelines that scale.</h1>
+                    <p class="hero-subtitle">With security embedded from the start.</p>
+                    
+                    <div class="hero-meta">
+                        <span class="meta-badge">Cloud Engineer</span>
+                        <span class="meta-badge">Data Engineer</span>
+                        <span class="meta-badge">Security Builder</span>
+                    </div>
+
+                    <p class="hero-description">
+                        I solve infrastructure and data problems—the kind that keep engineering teams up at night. Built cloud pipelines that process thousands of records daily. Tested systems for reliability and security. Investigated why things break and built systems that don't.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#work" class="button button-primary">See My Work</a>
+                        <a href="mailto:jjyothika47@gmail.com" class="button button-secondary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">What I Actually Do</h2>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            My background spans security, data, and infrastructure. But the throughline is the same: I ask hard questions, build things systematically, and ship systems people trust.
+                        </p>
+
+                        <p>
+                            I got curious about how systems work and how they can fail. That curiosity led me through a Diploma in Computer Science, then a B.Tech in Cybersecurity, multiple internships, and hands-on projects building everything from intrusion detection systems to data pipelines.
+                        </p>
+
+                        <p>
+                            What I learned matters more than what I built: security isn't bolted on later, data quality is upstream of everything, and systems need to be observable and debuggable. Those principles guide how I approach every project.
+                        </p>
+
+                        <p class="about-highlight">
+                            I'm looking for roles in cloud engineering, data engineering, software engineering, or technical QA where I can contribute immediately while growing into more complex problems.
+                        </p>
+                    </div>
+
+                    <div class="about-meta">
+                        <div class="meta-card">
+                            <h4>Background</h4>
+                            <p>B.Tech Cybersecurity (SNIST)<br>Diploma Computer Science</p>
+                        </div>
+                        <div class="meta-card">
+                            <h4>Experience</h4>
+                            <p>Security Operations Internship<br>Software Development Internship</p>
+                        </div>
+                        <div class="meta-card">
+                            <h4>Focus Areas</h4>
+                            <p>Cloud Infrastructure<br>Data Engineering, ML Systems</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="work" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Featured Work</h2>
+
+                <!-- PROJECT 1 -->
+                <article class="project" id="project-1">
+                    <div class="project-layout">
+                        <div class="project-text">
+                            <h3 class="project-title">Building Explainable Detection Systems at Scale</h3>
+                            <p class="project-subtitle">RT-XHIDS: Machine Learning-Based Intrusion Detection System</p>
+                            
+                            <div class="project-problem">
+                                <h4>The Challenge</h4>
+                                <p>Most ML-based threat detection systems are black boxes. Security teams can't act on alerts they don't understand. Traditional systems can't scale to enterprise-volume datasets without drowning in false positives.</p>
+                            </div>
+
+                            <div class="project-approach">
+                                <h4>The Approach</h4>
+                                <p>Analyzed 40K+ attack records from benchmark datasets (NSL-KDD, UNSW-NB15). Designed ensemble architecture combining 5 models: Random Forest, XGBoost, LightGBM, Extra Trees, and Deep Neural Network. Built SHAP-based explainability layer for human interpretability. Created three-tier classification system (ATTACK/UNCERTAIN/CLEAN) for alert prioritization.</p>
+                            </div>
+
+                            <div class="project-learning">
+                                <h4>The Learning</h4>
+                                <p>This isn't just about achieving 95% accuracy. It's about building systems that humans trust and can act on immediately. Addressed class imbalance using SMOTE, feature selection for dimensionality reduction, and cross-validation for robust evaluation. That's cloud-native thinking: reliable, observable, maintainable.</p>
+                            </div>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">TensorFlow</span>
+                                <span class="tech-tag">scikit-learn</span>
+                                <span class="tech-tag">SHAP</span>
+                                <span class="tech-tag">Streamlit</span>
+                                <span class="tech-tag">Data Analysis</span>
+                            </div>
+                        </div>
+
+                        <div class="project-visual">
+      <div class="project-visual-placeholder">
+        <div class="visual-accent-1"></div>
+        <img src="project1.png" alt="Project Visual" class="project-img">
+        <p class="visual-caption">ML Ensemble<br>Detection System</p>
+      </div>
+    </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 2 -->
+                <article class="project" id="project-2">
+                    <div class="project-layout project-layout-reverse">
+                        <div class="project-text">
+                            <h3 class="project-title">Infrastructure Monitoring and Incident Response Framework</h3>
+                            <p class="project-subtitle">Network Security Lab: Visibility, Investigation, Resolution</p>
+                            
+                            <div class="project-problem">
+                                <h4>The Challenge</h4>
+                                <p>Security and infrastructure teams need visibility into network behavior, structured investigation processes, and reproducible incident documentation. Manual processes don't scale. Incident response needs to be systematic, not chaotic.</p>
+                            </div>
+
+                            <div class="project-approach">
+                                <h4>The Approach</h4>
+                                <p>Built network monitoring lab using Wireshark and Nmap. Designed firewall rule testing methodology. Created incident investigation templates following ITIL principles. Developed handover procedures for shift-based teams. Simulated attack scenarios for validation testing.</p>
+                            </div>
+
+                            <div class="project-learning">
+                                <h4>The Learning</h4>
+                                <p>Good infrastructure is invisible when it works, obvious when it doesn't. This project is about building systems that are observable, debuggable, and maintainable—core cloud engineering principles. Practiced packet-level analysis, network topology mapping, rule evaluation, and systematic root-cause analysis.</p>
+                            </div>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Wireshark</span>
+                                <span class="tech-tag">Nmap</span>
+                                <span class="tech-tag">Networking</span>
+                                <span class="tech-tag">Linux</span>
+                                <span class="tech-tag">Firewall Rules</span>
+                                <span class="tech-tag">ITIL</span>
+                            </div>
+                        </div>
+
+                        <div class="project-visual">
+                            <div class="project-visual-placeholder">
+                                <div class="visual-accent-3"></div>
+                                <div class="visual-accent-4"></div>
+                                <p>Infrastructure<br>Monitoring</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 3 -->
+                <article class="project" id="project-3">
+                    <div class="project-layout">
+                        <div class="project-text">
+                            <h3 class="project-title">Security Testing and Vulnerability Assessment Methodology</h3>
+                            <p class="project-subtitle">Password Security Lab: Lab-Based Testing and Remediation</p>
+                            
+                            <div class="project-problem">
+                                <h4>The Challenge</h4>
+                                <p>Weak authentication is still the #1 vector for unauthorized access. Organizations need structured processes to identify and remediate password weaknesses before they reach production. Security testing needs to be systematic, repeatable, and measurable.</p>
+                            </div>
+
+                            <div class="project-approach">
+                                <h4>The Approach</h4>
+                                <p>Conducted controlled lab testing using NTLM hash analysis. Performed dictionary and hybrid attacks on test accounts to identify weak passwords. Documented findings and remediation recommendations. Built security policy recommendations (banned-password lists, MFA, authentication best practices).</p>
+                            </div>
+
+                            <div class="project-learning">
+                                <h4>The Learning</h4>
+                                <p>Security testing isn't compliance theater—it's engineering. Hands-on experience with Windows authentication mechanisms, hash formats, and attack methodologies. Built testing procedures that could be integrated into security CI/CD pipelines. This is how you ship secure systems: through systematic, repeatable testing.</p>
+                            </div>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Security Testing</span>
+                                <span class="tech-tag">NTLM</span>
+                                <span class="tech-tag">Password Analysis</span>
+                                <span class="tech-tag">Lab Testing</span>
+                                <span class="tech-tag">Documentation</span>
+                                <span class="tech-tag">QA Methodology</span>
+                            </div>
+                        </div>
+
+                        <div class="project-visual">
+                            <div class="project-visual-placeholder">
+                                <div class="visual-accent-5"></div>
+                                <div class="visual-accent-6"></div>
+                                <p>Security Testing<br>Framework</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT 4 -->
+                <article class="project" id="project-4">
+                    <div class="project-layout project-layout-reverse">
+                        <div class="project-text">
+                            <h3 class="project-title">ETL Pipeline Design and Data Quality Engineering</h3>
+                            <p class="project-subtitle">Customer Data Integration: Validation, Transformation, Scale</p>
+                            
+                            <div class="project-problem">
+                                <h4>The Challenge</h4>
+                                <p>Customer data lives across multiple systems with inconsistent schemas and quality issues. Building reliable data products requires robust pipeline design. Data quality is upstream of everything—analytics, ML, decision-making. Good engineers think about data as a product, not a byproduct.</p>
+                            </div>
+
+                            <div class="project-approach">
+                                <h4>The Approach</h4>
+                                <p>Designed ETL workflow using Informatica IICS and Snowflake. Built data validation rules and transformation logic. Improved data quality through deduplication and consistency checks. Documented data lineage and transformation steps. Tested pipeline performance and reliability at scale.</p>
+                            </div>
+
+                            <div class="project-learning">
+                            <h4>The Learning</h4>
+                                <p>Low-code ETL tools like Informatica are powerful, but understanding the underlying data transformations is critical. Experience with cloud data warehouses (Snowflake) means understanding how to design for query efficiency and cost. Data quality frameworks aren't academic—they're the foundation of everything downstream.</p>
+                            </div>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Informatica IICS</span>
+                                <span class="tech-tag">Snowflake</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">ETL Design</span>
+                                <span class="tech-tag">Data Quality</span>
+                                <span class="tech-tag">Cloud Data Warehouse</span>
+                            </div>
+                        </div>
+
+                        <div class="project-visual">
+                            <div class="project-visual-placeholder">
+                                <div class="visual-accent-1"></div>
+                                <div class="visual-accent-3"></div>
+                                <p>Data Pipeline<br>Architecture</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Cloud & Infrastructure</h3>
+                        <ul class="skill-list">
+                            <li>Network fundamentals (TCP/IP, DNS, routing)</li>
+                            <li>Firewall configuration and rule evaluation</li>
+                            <li>Cloud security principles (IAM, encryption)</li>
+                            <li>Infrastructure monitoring and observability</li>
+                            <li>Incident investigation and troubleshooting</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Data Engineering</h3>
+                        <ul class="skill-list">
+                            <li>ETL/ELT pipeline design</li>
+                            <li>Data warehousing (Snowflake)</li>
+                            <li>SQL and query optimization</li>
+                            <li>Data quality and validation frameworks</li>
+                            <li>Informatica IICS integration platform</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Software & Testing</h3>
+                        <ul class="skill-list">
+                            <li>Python (scripting, automation, analysis)</li>
+                            <li>System design and architecture thinking</li>
+                            <li>Testing methodology (unit, integration, validation)</li>
+                            <li>Debugging and root cause analysis</li>
+                            <li>Git and version control</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">ML & Data Analysis</h3>
+                        <ul class="skill-list">
+                            <li>Machine learning fundamentals</li>
+                            <li>scikit-learn, TensorFlow, PyTorch</li>
+                            <li>Feature engineering and selection</li>
+                            <li>Model evaluation and validation</li>
+                            <li>Explainable AI (SHAP)</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Data Tools & Libraries</h3>
+                        <ul class="skill-list">
+                            <li>Pandas, NumPy (data manipulation)</li>
+                            <li>Streamlit (rapid dashboarding)</li>
+                            <li>Wireshark, Nmap (network analysis)</li>
+                            <li>Linux and command-line tools</li>
+                            <li>Jupyter Notebooks for analysis</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Certifications</h3>
+                        <ul class="skill-list">
+                            <li>CCNA (Cisco Certified Network Associate)</li>
+                            <li>NPTEL Cryptography & Network Security</li>
+                            <li>Palo Alto Networks Cybersecurity Internship</li>
+                            <li>Cisco Data Analytics Essentials</li>
+                            <li>Hands-on: Informatica, Snowflake</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="section experience-section">
+            <div class="container">
+                <h2 class="section-title">Experience & Impact</h2>
+
+                <div class="experience-grid">
+                    <div class="experience-item">
+                        <h4>Security Operations Internship</h4>
+                        <p class="experience-company">Supraja Technologies, Hyderabad</p>
+                        <p class="experience-duration">4 months, June - September 2025</p>
+                        <p class="experience-description">Investigated first-line security incidents, conducted vulnerability assessments, analyzed security logs, and created incident documentation. Gained hands-on experience in infrastructure monitoring and SLA tracking in managed services environment.</p>
+                    </div>
+
+                    <div class="experience-item">
+                        <h4>Software Development Internship</h4>
+                        <p class="experience-company">Industech, Hyderabad</p>
+                        <p class="experience-duration">6 months, June - November 2022</p>
+                        <p class="experience-description">Developed and tested Java web applications. Studied HTTP protocols and security implications. Applied version control practices using Git. Learned application deployment and cloud-native principles.</p>
+                    </div>
+
+                    <div class="experience-item">
+                        <h4>Technical Metrics</h4>
+                        <p class="experience-description">
+                            40K+ attack records analyzed and classified from benchmark datasets. 5-model ensemble trained and evaluated for threat detection. Multiple cybersecurity labs built from scratch. 4 production-grade projects with real-world problem solving.
+                        </p>
+                    </div>
+
+                    <div class="experience-item">
+                        <h4>Education</h4>
+                        <p class="experience-company">Sreenidhi Institute of Science & Technology (SNIST)</p>
+                        <p class="experience-duration">B.Tech Cybersecurity | CGPA 7.5 | Graduating April 2026</p>
+                        <p class="experience-company">Government Polytechnic for Women</p>
+                        <p class="experience-duration">Diploma in Computer Science | 2020-2023</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Let's Talk</h2>
+                
+                <div class="contact-content">
+                    <p class="contact-intro">
+                        Whether you're hiring for cloud engineering, data engineering, software engineering, or security roles—let's discuss how I can contribute to your team.
+                    </p>
+
+                    <div class="contact-links">
+                        <a href="mailto:jjyothika47@gmail.com" class="button button-primary">Send Email</a>
+                        <a href="https://linkedin.com/in/kotagiri-jyothika-jk" target="_blank" class="button button-secondary">LinkedIn</a>
+                        <a href="https://github.com" target="_blank" class="button button-secondary">GitHub</a>
+                    </div>
+
+                    <div class="contact-info">
+                        <p>Hyderabad, Telangana, India</p>
+                        <p>Available for full-time roles starting April 2026</p>
+                        <p>Open to relocation: Bangalore, Chennai, Pune, Mumbai</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="container">
+                <p>Designed and built by Jyothika Kotagiri. All rights reserved.</p>
+                <p class="footer-updated">Last updated: 2026</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
